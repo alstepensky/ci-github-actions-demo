@@ -1,4 +1,4 @@
-# ci-github-actions-dem
+# ci-github-actions-demo
 
 CI with GitHub Actions
 
@@ -38,4 +38,4 @@ CI workflow: Successful
 
 Python matrix: 4/4 jobs passed
 
-Scheduled workflow: Manual execution verified successfullyo
+Scheduled workflow: Manual execution verified successfully
