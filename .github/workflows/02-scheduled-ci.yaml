@@ -1,0 +1,18 @@
+name: Scheduled CI
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+
+  workflow_dispatch:
+
+jobs:
+  scheduled_build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Print scheduled message
+        run: echo "Scheduled build completed successfully!"
